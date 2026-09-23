@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FinVision AI — Intelligent Loan Eligibility & Financial Assistance Platform</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  
+  <!-- Google Fonts: Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container">
+      <a href="#" class="brand-logo" data-switch-tab="home">
+        <svg viewBox="0 0 100 100">
+          <defs>
+            <linearGradient id="navGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#00F2FE"/>
+              <stop offset="100%" stop-color="#7F00FF"/>
+            </linearGradient>
+          </defs>
+          <rect width="100" height="100" rx="24" fill="#050816" stroke="url(#navGrad)" stroke-width="4"/>
+          <path d="M28 68 L42 40 L54 55 L72 28" fill="none" stroke="url(#navGrad)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="72" cy="28" r="6" fill="#00F2FE"/>
+        </svg>
+        <span>FinVision <span class="gradient-text">AI</span></span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a class="nav-link active" data-tab="home">Home</a></li>
+        <li><a class="nav-link" data-tab="loan">Loan Eligibility</a></li>
+        <li><a class="nav-link" data-tab="credit">Credit Score</a></li>
+        <li><a class="nav-link" data-tab="emi">EMI Calculator</a></li>
+        <li><a class="nav-link" data-tab="ai">AI Tips</a></li>
+        <li><a class="nav-link" data-tab="dashboard">Dashboard</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="btn btn-primary" data-switch-tab="loan">Check My Eligibility</button>
+        <button class="mobile-toggle" id="mobile-menu-toggle" aria-label="Toggle Navigation Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT CONTAINER -->
+  <main class="container" style="padding-top: 2rem;">
+
+    <!-- ===================================================================
+         A. LANDING / HOME TAB
+         =================================================================== -->
+    <section id="tab-home" class="tab-content active">
+      <!-- Hero Section -->
+      <div class="hero">
+        <div class="hero-badge">✨ Next-Generation AI BFSI Financial Assistant</div>
+        <h1 class="hero-title">
+          AI-Powered Financial Decisions, <span class="gradient-text">Simplified.</span>
+        </h1>
+        <p class="hero-subtitle">
+          Check your loan eligibility, understand your credit profile, calculate EMIs, and get personalized financial insights — all in one place.
+        </p>
+        <div class="hero-buttons">
+          <button class="btn btn-primary" data-switch-tab="loan">Check Loan Eligibility →</button>
+          <button class="btn btn-secondary" data-switch-tab="emi">Explore Financial Tools</button>
+        </div>
+
+        <!-- 4 Core Feature Cards -->
+        <div class="features-grid">
+          <div class="glass-card feature-card" data-switch-tab="loan">
+            <div class="feature-icon">📊</div>
+            <h3>Loan Eligibility</h3>
+            <p>Calculate eligible borrowing limits, debt-to-income ratio, and disposable margin in seconds.</p>
+          </div>
+
+          <div class="glass-card feature-card" data-switch-tab="credit">
+            <div class="feature-icon">🛡️</div>
+            <h3>Credit Score Analyzer</h3>
+            <p>Visual credit health meter, credit utilization breakdown, and personalized score boosting tips.</p>
+          </div>
+
+          <div class="glass-card feature-card" data-switch-tab="emi">
+            <div class="feature-icon">🧮</div>
+            <h3>EMI Calculator</h3>
+            <p>Interactive principal vs interest charts and complete month-by-month amortization schedules.</p>
+          </div>
+
+          <div class="glass-card feature-card" data-switch-tab="ai">
+            <div class="feature-icon">🤖</div>
+            <h3>AI Financial Tips</h3>
+            <p>Ask Claude AI tailored questions about debt reduction, loan affordability, and financial strategy.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- How It Works Section -->
+      <div class="section" id="how-it-works">
+        <div class="section-header">
+          <span class="section-tag">Simple & Transparent</span>
+          <h2 class="section-title">How It Works</h2>
+          <p class="section-subtitle">Four seamless steps to gain complete clarity over your financial health.</p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="glass-card step-card">
+            <div class="step-number">1</div>
+            <h3>Enter Financial Details</h3>
+            <p>Input your income, monthly expenses, existing EMIs, and desired loan parameters safely.</p>
+          </div>
+
+          <div class="glass-card step-card">
+            <div class="step-number">2</div>
+            <h3>AI Analyzes Profile</h3>
+            <p>Our intelligent engine evaluates your debt-to-income ratio and credit health metrics.</p>
+          </div>
+
+          <div class="glass-card step-card">
+            <div class="step-number">3</div>
+            <h3>Get Instant Insights</h3>
+            <p>View detailed visual cards, repayment charts, risk indicators, and potential loan limits.</p>
+          </div>
+
+          <div class="glass-card step-card">
+            <div class="step-number">4</div>
+            <h3>Make Better Decisions</h3>
+            <p>Receive actionable, tailored AI guidance to optimize your borrowing and savings plan.</p>
+          </div>
+        </div>
+
+        <!-- Trust & Security Disclaimer Section -->
+        <div class="trust-banner">
+          <div class="trust-icon">🔒</div>
+          <div class="trust-text">
+            <h4>Educational Assessment Platform</h4>
+            <p>FinVision AI provides estimated analysis for educational and financial literacy purposes. Results are non-binding and do not represent formal bank loan approvals or credit bureau guarantees.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         B. LOAN ELIGIBILITY CHECKER TAB
+         =================================================================== -->
+    <section id="tab-loan" class="tab-content" style="padding-top: 6rem;">
+      <div class="section-header">
+        <span class="section-tag">Core Tool</span>
+        <h2 class="section-title">Loan Eligibility Checker</h2>
+        <p class="section-subtitle">Evaluate your maximum borrowing capacity and estimated EMI burden.</p>
+      </div>
+
+      <div class="glass-card">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom: 1.5rem; flex-wrap:wrap; gap:1rem;">
+          <h3 style="font-size:1.25rem;">Enter Your Financial Details</h3>
+          <button type="button" class="btn btn-demo" id="btn-try-demo-loan">⚡ Try Demo Data</button>
+        </div>
+
+        <form id="loan-eligibility-form">
+          <div class="form-grid">
+            <!-- Personal Information -->
+            <div class="form-group">
+              <label class="form-label" for="loan-name">Full Name</label>
+              <input type="text" id="loan-name" class="form-input" placeholder="e.g. Rahul Sharma" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="loan-age">Age <span class="hint">(18-80 years)</span></label>
+              <input type="number" id="loan-age" class="form-input" min="18" max="80" placeholder="e.g. 25" required>
+              <span class="error-text" id="loan-age-error"></span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="loan-employment">Employment Type</label>
+              <select id="loan-employment" class="form-select">
+                <option value="salaried">Salaried</option>
+                <option value="self-employed">Self-employed</option>
+                <option value="business">Business Owner</option>
+                <option value="student">Student</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="loan-score">Credit Score <span class="hint">(300-850)</span></label>
+              <input type="number" id="loan-score" class="form-input" min="300" max="850" placeholder="e.g. 750" required>
+              <span class="error-text" id="loan-score-error"></span>
+            </div>
+
+            <!-- Financial Information -->
+            <div class="form-group">
+              <label class="form-label" for="loan-income">Gross Monthly Income</label>
+              <div class="input-wrapper">
+                <span class="input-prefix">₹</span>
+                <input type="number" id="loan-income" class="form-input" placeholder="e.g. 50000" required>
+              </div>
+              <span class="error-text" id="loan-income-error"></span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="loan-expenses">Monthly Living Expenses</label>
+              <div class="input-wrapper">
+                <span class="input-prefix">₹</span>
+                <input type="number" id="loan-expenses" class="form-input" placeholder="e.g. 20000" required>
+              </div>
+              <span class="error-text" id="loan-expenses-error"></span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="loan-existing-emi">Existing Monthly EMIs</label>
+              <div class="input-wrapper">
+                <span class="input-prefix">₹</span>
+                <input type="number" id="loan-existing-emi" class="form-input" placeholder="e.g. 5000" required>
+              </div>
+              <span class="error-text" id="loan-existing-emi-error"></span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="loan-amount">Desired Loan Amount</label>
+              <div class="input-wrapper">
+                <span class="input-prefix">₹</span>
+                <input type="number" id="loan-amount" class="form-input" placeholder="e.g. 500000" required>
+              </div>
+              <span class="error-text" id="loan-amount-error"></span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="loan-tenure">Loan Tenure <span class="hint">(Years)</span></label>
+              <input type="number" id="loan-tenure" class="form-input" min="1" max="30" placeholder="e.g. 5" required>
+              <span class="error-text" id="loan-tenure-error"></span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="loan-rate">Expected Interest Rate <span class="hint">(% p.a.)</span></label>
+              <input type="number" id="loan-rate" class="form-input" step="0.1" min="1" max="30" placeholder="e.g. 10" required>
+              <span class="error-text" id="loan-rate-error"></span>
+            </div>
+
+            <div class="form-group full-width" style="margin-top: 1rem;">
+              <button type="submit" class="btn btn-primary" style="width: 100%;">Check Eligibility Now</button>
+            </div>
+          </div>
+        </form>
+      </div>
+
+      <!-- Eligibility Output Container -->
+      <div id="loan-result-container"></div>
+    </section>
+
+    <!-- ===================================================================
+         C. CREDIT SCORE ANALYZER TAB
+         =================================================================== -->
+    <section id="tab-credit" class="tab-content" style="padding-top: 6rem;">
+      <div class="section-header">
+        <span class="section-tag">Credit Health</span>
+        <h2 class="section-title">Credit Score Analyzer</h2>
+        <p class="section-subtitle">Understand how lenders view your creditworthiness and unlock better interest rates.</p>
+      </div>
+
+      <div class="glass-card">
+        <form id="credit-analyzer-form">
+          <div class="form-grid">
+            <div class="form-group">
+              <label class="form-label" for="credit-score-input">Current Credit Score</label>
+              <input type="number" id="credit-score-input" class="form-input" min="300" max="850" placeholder="e.g. 750" required>
+              <span class="error-text" id="credit-score-input-error"></span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="credit-util-input">Credit Utilization % <span class="hint">(Cards & Overdrafts)</span></label>
+              <input type="number" id="credit-util-input" class="form-input" min="0" max="100" placeholder="e.g. 25">
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="credit-loans-input">Active Loans Count</label>
+              <input type="number" id="credit-loans-input" class="form-input" min="0" placeholder="e.g. 1">
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="credit-cards-input">Active Credit Cards</label>
+              <input type="number" id="credit-cards-input" class="form-input" min="0" placeholder="e.g. 2">
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="credit-history-input">Credit History Length <span class="hint">(Years)</span></label>
+              <input type="number" id="credit-history-input" class="form-input" min="0" placeholder="e.g. 4">
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="credit-inquiries-input">Hard Inquiries <span class="hint">(Past 6 Months)</span></label>
+              <input type="number" id="credit-inquiries-input" class="form-input" min="0" placeholder="e.g. 1">
+            </div>
+
+            <div class="form-group full-width" style="margin-top: 1rem;">
+              <button type="submit" class="btn btn-primary" style="width: 100%;">Analyze Credit Profile</button>
+            </div>
+          </div>
+        </form>
+      </div>
+
+      <div id="credit-result-container"></div>
+    </section>
+
+    <!-- ===================================================================
+         D. EMI CALCULATOR TAB
+         =================================================================== -->
+    <section id="tab-emi" class="tab-content" style="padding-top: 6rem;">
+      <div class="section-header">
+        <span class="section-tag">Interactive Calculator</span>
+        <h2 class="section-title">EMI & Amortization Calculator</h2>
+        <p class="section-subtitle">Calculate exact monthly installments, interest overhead, and full repayment tables.</p>
+      </div>
+
+      <div class="glass-card">
+        <form id="emi-calculator-form">
+          <div class="form-grid">
+            <div class="form-group">
+              <label class="form-label" for="emi-amount-input">Principal Loan Amount</label>
+              <div class="input-wrapper">
+                <span class="input-prefix">₹</span>
+                <input type="number" id="emi-amount-input" class="form-input" placeholder="e.g. 500000" required>
+              </div>
+              <span class="error-text" id="emi-amount-input-error"></span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="emi-rate-input">Interest Rate <span class="hint">(% p.a.)</span></label>
+              <input type="number" id="emi-rate-input" class="form-input" step="0.1" placeholder="e.g. 10" required>
+              <span class="error-text" id="emi-rate-input-error"></span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="emi-tenure-input">Loan Tenure</label>
+              <input type="number" id="emi-tenure-input" class="form-input" placeholder="e.g. 5" required>
+              <span class="error-text" id="emi-tenure-input-error"></span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="emi-tenure-type">Tenure Unit</label>
+              <select id="emi-tenure-type" class="form-select">
+                <option value="years">Years</option>
+                <option value="months">Months</option>
+              </select>
+            </div>
+
+            <div class="form-group full-width" style="margin-top: 1rem;">
+              <button type="submit" class="btn btn-primary" style="width: 100%;">Calculate EMI & Schedule</button>
+            </div>
+          </div>
+        </form>
+      </div>
+
+      <!-- EMI Calculation Results Container -->
+      <div id="emi-results-section" style="display:none; margin-top:2.5rem;">
+        <div class="glass-card">
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1rem; margin-bottom:2rem;">
+            <h3 style="font-size:1.5rem;">Repayment Summary</h3>
+            <button type="button" class="btn btn-secondary" id="btn-print-emi">🖨️ Print / Save Schedule</button>
+          </div>
+
+          <div class="metrics-grid">
+            <div class="metric-card">
+              <div class="metric-label">Monthly EMI</div>
+              <div class="metric-value cyan" id="emi-res-monthly">₹0</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-label">Principal Amount</div>
+              <div class="metric-value green" id="emi-res-principal">₹0</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-label">Total Interest Payable</div>
+              <div class="metric-value purple" id="emi-res-interest">₹0</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-label">Total Payment (P + I)</div>
+              <div class="metric-value amber" id="emi-res-total">₹0</div>
+            </div>
+          </div>
+
+          <!-- Donut Chart Container -->
+          <div style="text-align:center; margin: 2rem 0;">
+            <h4 style="margin-bottom:1rem; font-size:1.1rem; color:var(--text-secondary);">Principal vs Interest Breakdown</h4>
+            <div class="chart-container">
+              <canvas id="emi-donut-chart" width="300" height="260"></canvas>
+            </div>
+          </div>
+
+          <!-- Amortization Schedule Table -->
+          <h4 style="font-size:1.2rem; margin-top:2.5rem; margin-bottom:1rem;">Month-by-Month Amortization Table</h4>
+          <div class="table-responsive">
+            <table class="amortization-table">
+              <thead>
+                <tr>
+                  <th>Installment</th>
+                  <th>Principal Paid</th>
+                  <th>Interest Paid</th>
+                  <th>Remaining Balance</th>
+                </tr>
+              </thead>
+              <tbody id="amortization-table-body"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         E. AI FINANCIAL TIPS TAB (CLAUDE AI INTEGRATION)
+         =================================================================== -->
+    <section id="tab-ai" class="tab-content" style="padding-top: 6rem;">
+      <div class="section-header">
+        <span class="section-tag">Powered by Claude AI</span>
+        <h2 class="section-title">AI Financial Advisor</h2>
+        <p class="section-subtitle">Get personalized, educational guidance on debt reduction, credit optimization, and smart borrowing.</p>
+      </div>
+
+      <div class="glass-card chat-container">
+        <!-- Chat History Window -->
+        <div class="chat-messages" id="ai-chat-messages">
+          <div class="chat-bubble ai">
+            Hello! I am <strong>FinVision AI</strong>, your personal financial assistant. How can I help you optimize your loans, EMI schedules, or credit score today?
+          </div>
+        </div>
+
+        <!-- Quick Preset Prompt Chips -->
+        <div class="chat-quick-prompts">
+          <button class="prompt-chip">How can I improve my credit score?</button>
+          <button class="prompt-chip">Can I afford this loan?</button>
+          <button class="prompt-chip">How can I reduce my EMI?</button>
+          <button class="prompt-chip">How much should I save every month?</button>
+          <button class="prompt-chip">Should I take a longer loan tenure?</button>
+        </div>
+
+        <!-- Chat Input Form -->
+        <form id="ai-chat-form" class="chat-input-row">
+          <input type="text" id="ai-chat-input" class="form-input" placeholder="Ask your financial question here..." required>
+          <button type="submit" class="btn btn-primary">Send ↑</button>
+        </form>
+      </div>
+
+      <!-- AI Safety Disclaimer -->
+      <p style="text-align:center; font-size:0.8rem; color:var(--text-muted); margin-top:1rem;">
+        * FinVision AI is for educational purposes only. It does not provide formal bank approvals, binding financial advice, or guaranteed credit outcomes.
+      </p>
+    </section>
+
+    <!-- ===================================================================
+         F. FINANCIAL DASHBOARD TAB
+         =================================================================== -->
+    <section id="tab-dashboard" class="tab-content" style="padding-top: 6rem;">
+      <div class="section-header">
+        <span class="section-tag">Overview</span>
+        <h2 class="section-title">Financial Health Dashboard</h2>
+        <p class="section-subtitle">Consolidated view of your financial metrics and borrowing capability.</p>
+      </div>
+
+      <div class="glass-card" style="margin-bottom: 2rem;">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1rem; flex-wrap:wrap; gap:1rem;">
+          <div>
+            <h3 style="font-size:1.35rem;">Overall Financial Score</h3>
+            <p style="color:var(--text-secondary); font-size:0.9rem;">Composite score evaluating income, debt burden, credit, and savings</p>
+          </div>
+          <span style="font-size:1.75rem; font-weight:800; color:var(--primary-cyan);" id="dash-health-score">85/100</span>
+        </div>
+
+        <div class="progress-bar-bg" style="height:14px;">
+          <div class="progress-bar-fill" id="dash-health-bar" style="width:85%;"></div>
+        </div>
+      </div>
+
+      <div class="metrics-grid">
+        <div class="glass-card metric-card">
+          <div class="metric-label">Monthly Income</div>
+          <div class="metric-value green" id="dash-income">₹50,000</div>
+        </div>
+
+        <div class="glass-card metric-card">
+          <div class="metric-label">Monthly Living Expenses</div>
+          <div class="metric-value amber" id="dash-expenses">₹20,000</div>
+        </div>
+
+        <div class="glass-card metric-card">
+          <div class="metric-label">Existing EMIs</div>
+          <div class="metric-value purple" id="dash-emi">₹5,000</div>
+        </div>
+
+        <div class="glass-card metric-card">
+          <div class="metric-label">Net Disposable Margin</div>
+          <div class="metric-value cyan" id="dash-disposable">₹25,000</div>
+        </div>
+
+        <div class="glass-card metric-card">
+          <div class="metric-label">Baseline Credit Score</div>
+          <div class="metric-value cyan" id="dash-credit">750</div>
+        </div>
+
+        <div class="glass-card metric-card">
+          <div class="metric-label">Max Eligible Loan Limit</div>
+          <div class="metric-value green" id="dash-loan-limit">₹10,50,000</div>
+        </div>
+      </div>
+
+      <div class="glass-card" style="margin-top:2rem; text-align:center;">
+        <h3 style="font-size:1.25rem; margin-bottom:0.75rem;">Need to recalculate or update your figures?</h3>
+        <button class="btn btn-primary" data-switch-tab="loan">Run Loan Checker Again →</button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================================================================
+       H. FOOTER SECTION & DISCLAIMERS
+       =================================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="brand-logo" style="margin-bottom:1rem;">
+            <span>FinVision <span class="gradient-text">AI</span></span>
+          </div>
+          <p style="color:var(--text-secondary); font-size:0.9rem; line-height:1.6;">
+            Next-generation BFSI financial assistance platform designed for instant loan eligibility analysis, credit assessment, EMI forecasting, and AI financial guidance.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Financial Tools</h4>
+          <ul class="footer-links">
+            <li><a href="#" data-switch-tab="loan">Loan Eligibility Checker</a></li>
+            <li><a href="#" data-switch-tab="credit">Credit Score Analyzer</a></li>
+            <li><a href="#" data-switch-tab="emi">EMI Calculator</a></li>
+            <li><a href="#" data-switch-tab="ai">AI Financial Tips</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Platform Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="#" data-switch-tab="home">Home</a></li>
+            <li><a href="#" data-switch-tab="dashboard">Financial Dashboard</a></li>
+            <li><a href="#how-it-works">How It Works</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Security & Tech Stack</h4>
+          <p style="color:var(--text-muted); font-size:0.85rem;">
+            Built with HTML5, CSS3 Glassmorphism, Modern Vanilla JS, Claude AI API, and Google Sheets integration. Zero hardcoded credentials.
+          </p>
+        </div>
+      </div>
+
+      <!-- Financial Disclaimer (Requirement #22) -->
+      <div class="footer-disclaimer-box">
+        <strong>Financial Disclaimer:</strong> This platform provides estimates and educational financial information based on user-provided data. It does not guarantee loan approval, credit outcomes, or financial returns. Actual eligibility, interest rates, and approval decisions are determined by individual banks or financial institutions.
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 FinVision AI. Educational Engineering & Hackathon Project.</p>
+        <p>Designed with Glassmorphism & High-Performance Vanilla JS</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Application Scripts -->
+  <script src="js/utils.js"></script>
+  <script src="js/validation.js"></script>
+  <script src="js/loan.js"></script>
+  <script src="js/credit.js"></script>
+  <script src="js/emi.js"></script>
+  <script src="js/ai.js"></script>
+  <script src="js/sheets.js"></script>
+  <script src="js/dashboard.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

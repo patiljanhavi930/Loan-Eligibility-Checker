@@ -1,0 +1,29 @@
+{
+  "name": "ai-loan-eligibility-checker",
+  "version": "1.0.0",
+  "description": "AI-Powered BFSI Financial Assistance Platform for Loan Eligibility, Credit Analysis, EMI Calculation, and Financial Advice",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "fintech",
+    "bfsi",
+    "loan-eligibility",
+    "credit-score",
+    "emi-calculator",
+    "claude-ai",
+    "google-sheets"
+  ],
+  "author": "Antigravity AI",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.27.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "googleapis": "^140.0.0"
+  }
+}
